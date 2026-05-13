@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GandhaSiri</string>
+    <string name="register_tree">Register Tree</string>
+    <string name="panic_alert">Panic Alert</string>
+</resources>

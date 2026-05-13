@@ -1,0 +1,14 @@
+<resources>
+    <color name="sandalwood_50">#FFF8ED</color>
+    <color name="sandalwood_100">#F7E4C5</color>
+    <color name="sandalwood_300">#D99A5B</color>
+    <color name="sandalwood_500">#9B5A2E</color>
+    <color name="forest_500">#3F6F45</color>
+    <color name="forest_700">#25472E</color>
+    <color name="leaf_100">#DDECCB</color>
+    <color name="earth_700">#4A3327</color>
+    <color name="clay_600">#B14B37</color>
+    <color name="cream">#FFFCF6</color>
+    <color name="ink">#241A14</color>
+    <color name="muted_text">#74665B</color>
+</resources>

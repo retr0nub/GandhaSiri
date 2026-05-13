@@ -1,0 +1,3 @@
+<resources>
+    <dimen name="tree_image_placeholder_padding">22dp</dimen>
+</resources>
